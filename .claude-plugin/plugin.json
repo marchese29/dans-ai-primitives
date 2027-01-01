@@ -1,0 +1,8 @@
+{
+  "name": "dans-ai-primitives",
+  "description": "Implement-review loops for AI coding agents: skills, workflows, agents and the rubrics they review by.",
+  "version": "0.1.0",
+  "author": { "name": "Dan Marchese" },
+  "license": "MIT",
+  "repository": "https://github.com/marchese29/dans-ai-primitives"
+}

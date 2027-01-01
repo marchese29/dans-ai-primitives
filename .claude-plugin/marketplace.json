@@ -1,0 +1,11 @@
+{
+  "name": "dans-ai-primitives",
+  "owner": { "name": "Dan Marchese" },
+  "plugins": [
+    {
+      "name": "dans-ai-primitives",
+      "source": "./",
+      "description": "Implement-review loops for AI coding agents: skills, workflows, agents and the rubrics they review by."
+    }
+  ]
+}
